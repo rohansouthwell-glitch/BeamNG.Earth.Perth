@@ -5,6 +5,7 @@ What changed in each release of BeamNG.Earth, newest first.
 ## Unreleased
 
 ### Added
+- Mapped sidewalks and paved footpaths can now be raised, textured slabs that follow the ground and leave gaps at driveways and crossings.
 - **Stops on a GPS route** (GitHub #935, #886): on the 2D and 3D maps, right-click **Add stop here** (once a destination is set;
   or **+ Stop** on a search result on the 2D map) to add up to 10 stops on the way, such as a charging stop. The GPS box lists them in
   order, and you can reorder, remove or clear them. The GPS takes you to each stop in turn, the same way it takes you
